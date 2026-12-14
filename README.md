@@ -39,6 +39,8 @@ If we knew which coin created every experiment, estimating each coin would be si
 However, the coin identity is hidden. EM solves this missing-information problem by alternating between:
 
 1. **E-step:** estimate how likely each experiment came from Coin A or Coin B.
+````````
+
             prob_a = (
                 prior_a * likelihood_a
                 / (prior_a * likelihood_a + prior_b * likelihood_b)
@@ -101,7 +103,7 @@ However, the coin identity is hidden. EM solves this missing-information problem
 
 if __name__ == "__main__":
     em_coin_flipping_converge()
-```
+`````````````````
 ## Output
 
 <img width="422" height="377" alt="image" src="https://github.com/user-attachments/assets/3110fa87-ae63-4d9f-a37c-34d4037e36da" />
